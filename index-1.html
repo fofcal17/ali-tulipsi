@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عليّ 🌷</title>
+<style>
+:root{--bg1:#fff4f5;--bg2:#f7e9f1;--ink:#71485b}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+body{min-height:100vh;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 22%,#fff 0,#fff7f8 35%,#f7e8f0 100%);color:var(--ink)}
+.scene{width:min(100%,560px);min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 18px 34px;position:relative}
+h1{font-weight:600;font-size:clamp(30px,8vw,43px);letter-spacing:.04em;margin:0 0 7px;color:#a45d78;text-shadow:0 2px 18px #e8b8c9}
+.sub{font-size:13px;color:#b58b9c;margin-bottom:14px;letter-spacing:.08em}
+.bouquet{position:relative;width:min(94vw,470px);height:440px;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 18px 20px #b9899c25)}
+.glow{position:absolute;width:82%;height:70%;border-radius:50%;background:radial-gradient(ellipse,#f7dce7a8 0,transparent 70%);filter:blur(12px)}
+.flowers{position:absolute;inset:14px 4px 0;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(4,1fr);align-items:center;justify-items:center;z-index:2}
+.flower{width:100%;height:100%;max-width:74px;max-height:98px;position:relative;animation:sway 4s ease-in-out infinite;transform-origin:50% 90%;animation-delay:var(--delay)}
+.flower svg{width:100%;height:100%;overflow:visible}
+.petal{stroke:#ffffff70;stroke-width:1.1;stroke-linejoin:round}
+.stem{stroke:#72977c;stroke-width:2.1;stroke-linecap:round;fill:none;opacity:.45}
+.leaf{fill:#87a98a;opacity:.48}
+@keyframes sway{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2.5deg) translateY(-4px)}}
+.wrap{position:absolute;z-index:3;bottom:3px;width:78%;height:175px;pointer-events:none}
+.spark{position:absolute;z-index:4;color:#fff7c9;text-shadow:0 0 7px #d9a7b9,0 0 15px #fff;animation:twinkle 2.4s ease-in-out infinite;opacity:0;font-size:18px}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.45) rotate(0)}45%{opacity:1;transform:scale(1.15) rotate(25deg)}70%{opacity:.5;transform:scale(.8) rotate(45deg)}}
+.s1{top:15%;left:16%;animation-delay:.2s}.s2{top:28%;right:12%;animation-delay:1.1s}.s3{top:55%;left:8%;animation-delay:1.7s}.s4{top:48%;right:7%;animation-delay:.7s}.s5{top:8%;right:34%;animation-delay:1.4s}.s6{bottom:24%;left:28%;animation-delay:2s}.s7{bottom:32%;right:25%;animation-delay:.4s}
+.note{margin-top:-1px;border:1px solid #e9cbd7;background:#ffffffa8;color:#a06d82;border-radius:999px;padding:10px 20px;font-size:13px;backdrop-filter:blur(8px);cursor:pointer;box-shadow:0 5px 18px #c99aac20;transition:.25s}
+.note:active{transform:scale(.97)}.message{min-height:25px;margin-top:12px;color:#a66b82;font-size:14px;text-align:center;opacity:0;transition:opacity .5s}.message.show{opacity:1}
+@media(max-height:700px){.bouquet{height:370px}.wrap{height:145px}}
+</style></head>
+<body><main class="scene">
+<h1>عليّ</h1><div class="sub">باقة صغيرة… ومعناها كبير</div>
+<div class="bouquet" aria-label="باقة من أربع وعشرين زهرة توليب ملونة">
+<div class="glow"></div><div class="flowers" id="flowers"></div>
+<svg class="wrap" viewBox="0 0 360 180" aria-hidden="true">
+ <path d="M34 5 Q180 55 326 5 L276 165 Q180 184 84 165Z" fill="#d9a8b8" opacity=".48"/>
+ <path d="M34 5 Q180 55 326 5 L276 165 Q180 184 84 165Z" fill="none" stroke="#bd849b" stroke-width="2" opacity=".6"/>
+ <path d="M34 5 Q180 55 180 62 Q180 55 326 5" fill="none" stroke="#f9e7ed" stroke-width="4" opacity=".9"/>
+ <path d="M180 63 C126 84 122 120 154 124 C177 126 180 95 180 63 C180 95 183 126 206 124 C238 120 234 84 180 63Z" fill="#b86f8b" stroke="#f6dce5" stroke-width="2"/>
+ <path d="M180 75 Q166 103 180 117 Q194 103 180 75" fill="#e5b7c7"/>
+</svg>
+<span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span><span class="spark s4">✧</span><span class="spark s5">✦</span><span class="spark s6">✧</span><span class="spark s7">✦</span>
+</div>
+<button class="note" id="reveal">اضغط هنا ✨</button><div class="message" id="message">بعض الأشياء الجميلة… تنهدى بدون مناسبة. 🌷</div>
+</main>
+<script>
+const colors=['#e99aab','#f2b2bd','#d96f8e','#f5c3ca','#df829d','#e8a2bd','#f3a8a1','#cf7891'];
+const positions=[
+[0,0],[0,1],[0,2],[0,3],[0,4],[0,5],
+[1,0],[1,1],[1,2],[1,3],[1,4],[1,5],
+[2,0],[2,1],[2,2],[2,3],[2,4],[2,5],
+[3,0],[3,1],[3,2],[3,3],[3,4],[3,5]
+];
+const holder=document.getElementById('flowers');
+positions.forEach(([r,c],i)=>{
+ const hue=colors[(i*5+Math.floor(i/3))%colors.length];
+ const el=document.createElement('div');el.className='flower';el.style.setProperty('--delay',`${(i%7)*-.42}s`);
+ el.style.gridRow=r+1;el.style.gridColumn=c+1;
+ el.style.transform=`translateY(${[7,-2,5,-4][r]}px) scale(${[.86,.98,.94,.82][r]})`;
+ el.innerHTML=`<svg viewBox="0 0 70 100" aria-hidden="true">
+ <path class="stem" d="M35 43 Q34 68 35 97"/><path class="leaf" d="M35 75 Q13 57 12 73 Q19 87 35 82Z"/><path class="leaf" d="M35 84 Q54 65 59 79 Q53 91 35 89Z"/>
+ <path class="petal" fill="${hue}" d="M35 49 C18 43 14 28 21 13 Q26 3 34 17 Q40 1 48 12 Q59 28 49 42 Q43 49 35 49Z"/>
+ <path d="M35 47 Q29 29 34 17 Q39 31 35 47Z" fill="#fff" opacity=".19"/><path d="M21 16 Q26 9 30 22" fill="none" stroke="#fff" stroke-width="2" opacity=".35" stroke-linecap="round"/>
+ </svg>`;
+ holder.appendChild(el);
+});
+document.getElementById('reveal').addEventListener('click',()=>{document.getElementById('message').classList.toggle('show');document.getElementById('reveal').textContent=document.getElementById('message').classList.contains('show')?'🌷':'اضغط هنا ✨'});
+</script></body></html>
